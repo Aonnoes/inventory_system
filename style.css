@@ -1,0 +1,83 @@
+body {
+  font-family: "Segoe UI";
+  background: #fff;
+  color: #111;
+  margin: 0;
+}
+
+/* CENTERING FIX */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* PANELS */
+.panel {
+  border: 1px solid #000;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+/* INPUTS */
+input,
+select {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #000;
+  width: 150px;
+}
+
+/* BUTTONS */
+button {
+  padding: 8px 14px;
+  margin: 5px;
+  border: 1px solid #000;
+  background: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: black;
+  color: white;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  border-bottom: 2px solid black;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+tr:hover {
+  background: #f5f5f5;
+}
+
+/* HIGHLIGHT */
+.highlight {
+  background: #000 !important;
+  color: white;
+}
+
+/* OUTPUT */
+#output {
+  white-space: pre-wrap;
+  font-family: monospace;
+  padding: 10px;
+}

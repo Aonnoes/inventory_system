@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Inventory Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Inventory Dashboard</h1>
+
+      <!-- FORM -->
+      <div class="panel">
+        <h2>Add Product</h2>
+
+        <input id="name" placeholder="Name" />
+        <input id="qty" type="number" placeholder="Quantity" />
+        <input id="price" type="number" placeholder="Price" />
+        <input
+          id="spoil"
+          type="number"
+          step="0.01"
+          placeholder="Spoilage Rate"
+        />
+
+        <select id="category">
+          <option value="1">Fruits</option>
+          <option value="2">Dairy</option>
+          <option value="3">Beverages</option>
+          <option value="4">Snacks</option>
+          <option value="5">Vegetables</option>
+        </select>
+
+        <select id="supplier">
+          <option value="1">Supplier A</option>
+          <option value="2">Supplier B</option>
+          <option value="3">Supplier C</option>
+          <option value="4">Supplier D</option>
+          <option value="5">Supplier E</option>
+        </select>
+
+        <button onclick="add()">Add Product</button>
+        <button onclick="compute()">Analyze</button>
+      </div>
+
+      <!-- TABLE -->
+      <div class="panel">
+        <h2>Inventory</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Name</th>
+              <th>Qty</th>
+              <th>Price</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="data"></tbody>
+        </table>
+      </div>
+
+      <!-- OUTPUT -->
+      <div class="panel">
+        <h2>Prolog Insights</h2>
+        <div id="output"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
