@@ -90,4 +90,4 @@ C:\Program Files\swipl\bin\swipl.exe
 ### 6. Run the System
 
 Open your browser and navigate to:
-http://localhost/inventory_prolog
+http://localhost/inventory_system
