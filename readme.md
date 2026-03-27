@@ -42,11 +42,11 @@ A simple yet powerful inventory system that demonstrates the strengths of **Prol
 
 ## 📁 Project Structure
 
-inventory_prolog/
-│── index.html
-│── style.css
-│── script.js
-│── backend.php
+inventory_prolog/  
+│── index.html  
+│── style.css  
+│── script.js  
+│── backend.php  
 │── inventory.pl
 
 ---
@@ -55,41 +55,39 @@ inventory_prolog/
 
 ### 1. Install Requirements
 
-- XAMPP (Apache + MySQL)
-- SWI-Prolog
+- [XAMPP](https://www.apachefriends.org/) (Apache + MySQL)
+- [SWI-Prolog](https://www.swi-prolog.org/)
 
 ---
 
 ### 2. Place Project
 
-Copy the folder into:
+Copy the project folder into:
 C:\xampp\htdocs\inventory_prolog
-
----
 
 ### 3. Start XAMPP
 
-Open XAMPP Control Panel:
+Open the XAMPP Control Panel:
 
-- Start Apache ✅
-- Start MySQL ✅
+- Start **Apache** ✅
+- Start **MySQL** ✅
 
 ---
 
 ### 4. Setup Database
 
-Import database.sql into the XAMPP phpMyAdmin interface
+Import `database.sql` into the XAMPP **phpMyAdmin** interface.
+
+---
 
 ### 5. Install Prolog
 
-Make sure SWI-Prolog is installed here:
-
+Ensure SWI-Prolog is installed at:
 C:\Program Files\swipl\bin\swipl.exe
 
-⚠️ If installed elsewhere, update this line in backend.php:
+---
 
-$cmd = "\"C:\\Program Files\\swipl\\bin\\swipl.exe\" -s inventory.pl -g main -t halt."; 6. Run the System
+### 6. Run the System
 
-Open browser:
-
+Open your browser and navigate to:
 http://localhost/inventory_prolog
