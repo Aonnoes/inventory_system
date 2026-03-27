@@ -1,25 +1,38 @@
--- Create database
-CREATE DATABASE IF NOT EXISTS inventory_db;
-
+DROP DATABASE IF EXISTS inventory_db;
+CREATE DATABASE inventory_db;
 USE inventory_db;
 
--- Create products table
-CREATE TABLE IF NOT EXISTS products (
-    product_id INT AUTO_INCREMENT PRIMARY KEY,
-    product_name VARCHAR(100),
-    category VARCHAR(50),
-    quantity INT,
-    price DECIMAL(10,2),
-    expiry_date DATE,
-    reorder_level INT,
-    supplier VARCHAR(100)
+CREATE TABLE categories (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50)
 );
 
--- Sample data
-INSERT INTO products (product_name, category, quantity, price, expiry_date, reorder_level, supplier)
-VALUES
-('Milk', 'Dairy', 50, 80.00, '2026-04-01', 20, 'FreshFoods Inc.'),
-('Bread', 'Bakery', 30, 50.00, '2026-03-29', 15, 'BakeHouse'),
-('Canned Tuna', 'Canned Goods', 100, 120.00, '2027-01-01', 50, 'OceanFoods'),
-('Eggs', 'Dairy', 60, 10.00, '2026-03-28', 30, 'Happy Farms'),
-('Juice', 'Beverages', 25, 60.00, '2026-04-05', 20, 'FreshFoods Inc.');
+CREATE TABLE suppliers (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100)
+);
+
+CREATE TABLE products (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50),
+    category_id INT,
+    supplier_id INT,
+    quantity INT,
+    price DOUBLE,
+    spoilage_rate DOUBLE,
+    FOREIGN KEY (category_id) REFERENCES categories(id),
+    FOREIGN KEY (supplier_id) REFERENCES suppliers(id)
+);
+
+INSERT INTO categories (name) VALUES
+('Fruits'), ('Dairy'), ('Beverages'), ('Snacks'), ('Vegetables');
+
+INSERT INTO suppliers (name) VALUES
+('Supplier A'), ('Supplier B'), ('Supplier C'), ('Supplier D'), ('Supplier E');
+
+INSERT INTO products (name, category_id, supplier_id, quantity, price, spoilage_rate) VALUES
+('Apple', 1, 1, 100, 10, 0.1),
+('Milk', 2, 2, 50, 60, 0.3),
+('Cola', 3, 3, 200, 25, 0.05),
+('Chips', 4, 4, 80, 20, 0.02),
+('Carrot', 5, 5, 40, 15, 0.15);
